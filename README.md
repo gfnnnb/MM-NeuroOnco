@@ -120,7 +120,21 @@ Disclaimer: This dataset is intended strictly for academic research. It is not f
 For detailed governance, please refer to docs/ethics_and_governance.md.
 
 ## 📝 Citation
-If you find this project useful in your research, please cite our paper:
+
+If you use the MM-NeuroOnco dataset or benchmark, please cite our paper:
+
+**Paper:** [MM-NeuroOnco: A Multimodal Benchmark and Instruction Dataset for MRI-Based Brain Tumor Diagnosis](https://arxiv.org/abs/2602.22955)
+
+```bibtex
+@article{guo2026mmneuroonco,
+  title   = {MM-NeuroOnco: A Multimodal Benchmark and Instruction Dataset for MRI-Based Brain Tumor Diagnosis},
+  author  = {Guo, Feng and Liu, Jiaxiang and Li, Yang and Shi, Qianqian and Xu, Mingkun},
+  journal = {arXiv preprint arXiv:2602.22955},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2602.22955},
+  url     = {https://arxiv.org/abs/2602.22955}
+}
+```
 
 
 
